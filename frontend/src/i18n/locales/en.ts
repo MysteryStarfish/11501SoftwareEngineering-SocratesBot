@@ -388,6 +388,8 @@ export default {
     endingGoal: 'Inquiry complete — preparing your report',
     endingEarly: 'Finished early — preparing your report',
     endingTeacher: 'Your teacher ended the dialogue — preparing your report',
+    particlesOn: 'Falling effect: On',
+    particlesOff: 'Falling effect: Off',
     finishEarly: 'Finish early',
     finishEarlyTitle: 'Finish this inquiry early?',
     finishEarlyDescription:

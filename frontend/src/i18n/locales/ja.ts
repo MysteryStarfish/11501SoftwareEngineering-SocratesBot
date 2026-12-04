@@ -387,6 +387,8 @@ export default {
     endingGoal: '探究完了 — レポートを作成中',
     endingEarly: '早めに終了 — レポートを作成中',
     endingTeacher: '先生が対話を終了しました。レポートを作成中',
+    particlesOn: '舞い落ちる演出：オン',
+    particlesOff: '舞い落ちる演出：オフ',
     finishEarly: '早めに終える',
     finishEarlyTitle: '今回の探究を早めに終えますか？',
     finishEarlyDescription:

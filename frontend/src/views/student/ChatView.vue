@@ -40,6 +40,7 @@ import ChatBubble from '@/components/common/ChatBubble.vue'
 import ChatInput from '@/components/common/ChatInput.vue'
 import ConfirmDialog from '@/components/common/ConfirmDialog.vue'
 import PageTitle from '@/components/common/PageTitle.vue'
+import AmbientParticles from '@/components/common/AmbientParticles.vue'
 import QueryState from '@/components/common/QueryState.vue'
 import SpeakButton from '@/components/common/SpeakButton.vue'
 import { Button } from '@/components/ui/button'
@@ -394,8 +395,9 @@ const remaining = computed(() => Math.max(0, maxTurns.value - usedTurns.value))
           >
         </template>
       </PageTitle>
+      <AmbientParticles />
       <QueryState
-        class="mx-auto mt-4 max-w-[1000px]"
+        class="relative z-[1] mx-auto mt-4 max-w-[1000px]"
         :loading="loading"
         :error="loadError"
         :error-text="t('chat.loadError')"

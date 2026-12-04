@@ -389,6 +389,8 @@ export default {
     endingGoal: 'Indagación completada: preparando tu informe',
     endingEarly: 'Terminada antes: preparando tu informe',
     endingTeacher: 'Tu docente terminó el diálogo; preparando tu informe',
+    particlesOn: 'Efecto de caída: activado',
+    particlesOff: 'Efecto de caída: desactivado',
     finishEarly: 'Terminar antes',
     finishEarlyTitle: '¿Terminar esta indagación antes de tiempo?',
     finishEarlyDescription:

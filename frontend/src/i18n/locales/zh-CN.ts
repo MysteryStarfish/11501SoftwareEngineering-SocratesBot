@@ -381,6 +381,8 @@ export default {
     endingGoal: '探究完成，正在生成报告',
     endingEarly: '提前结束，正在生成报告',
     endingTeacher: '老师结束了对话，正在生成报告',
+    particlesOn: '飘落效果：开',
+    particlesOff: '飘落效果：关',
     finishEarly: '提前结束',
     finishEarlyTitle: '提前结束这次探究？',
     finishEarlyDescription:

@@ -390,6 +390,8 @@ export default {
     endingGoal: 'Enquête terminée — préparation du rapport',
     endingEarly: 'Terminé plus tôt — préparation du rapport',
     endingTeacher: 'Ton enseignant a terminé le dialogue — préparation du rapport',
+    particlesOn: 'Effet de chute : activé',
+    particlesOff: 'Effet de chute : désactivé',
     finishEarly: 'Terminer plus tôt',
     finishEarlyTitle: 'Terminer cette enquête plus tôt ?',
     finishEarlyDescription:

@@ -394,6 +394,8 @@ export default {
     endingGoal: 'Untersuchung abgeschlossen – Bericht wird erstellt',
     endingEarly: 'Vorzeitig beendet – Bericht wird erstellt',
     endingTeacher: 'Deine Lehrkraft hat den Dialog beendet – Bericht wird erstellt',
+    particlesOn: 'Fallender Effekt: An',
+    particlesOff: 'Fallender Effekt: Aus',
     finishEarly: 'Vorzeitig beenden',
     finishEarlyTitle: 'Diese Untersuchung vorzeitig beenden?',
     finishEarlyDescription:

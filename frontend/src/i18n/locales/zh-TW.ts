@@ -386,6 +386,8 @@ export default {
     endingGoal: '探究完成，正在製作報告',
     endingEarly: '提早結束，正在製作報告',
     endingTeacher: '老師結束了對話，正在製作報告',
+    particlesOn: '飄落效果：開',
+    particlesOff: '飄落效果：關',
     finishEarly: '提早結束',
     finishEarlyTitle: '提早結束這次探究？',
     finishEarlyDescription:
